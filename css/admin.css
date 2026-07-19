@@ -1,0 +1,400 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --gold: #d4af37;
+  --gold-dark: #b89118;
+
+  --dark: #101820;
+
+  --sidebar: #141e30;
+
+  --white: #fff;
+
+  --light: #f4f6fa;
+
+  --gray: #6b7280;
+
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  background: var(--light);
+}
+
+.wrapper {
+  display: flex;
+
+  min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 260px;
+
+  background: linear-gradient(180deg, #111827, #1f2937);
+
+  color: white;
+
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  bottom: 0;
+
+  padding: 30px 20px;
+
+  overflow-y: auto;
+}
+
+.logo {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  margin-bottom: 45px;
+}
+
+.logo i {
+  font-size: 34px;
+
+  color: var(--gold);
+}
+
+.menu {
+  list-style: none;
+
+  padding: 0;
+}
+
+.menu li {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 15px;
+
+  margin-bottom: 10px;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.menu li:hover {
+  background: #374151;
+}
+
+.menu li.active {
+  background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+}
+
+.menu i {
+  width: 25px;
+
+  font-size: 18px;
+}
+
+.menu-toggle{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:12px;
+    background:var(--gold);
+    color:#fff;
+    font-size:20px;
+
+    align-items:center;
+    justify-content:center;
+
+    display:none;
+}
+
+.sidebar-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.5);
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  transition: 0.3s;
+
+  z-index: 998;
+}
+
+.sidebar-overlay.show {
+  opacity: 1;
+
+  visibility: visible;
+}
+/* Content */
+
+.content {
+  margin-left: 260px;
+
+  width: calc(100% - 260px);
+
+  padding: 35px;
+}
+
+/* Header */
+
+.topbar {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 30px;
+
+  background: white;
+
+  padding: 20px 25px;
+
+  border-radius: 18px;
+
+  box-shadow: var(--shadow);
+
+  position: sticky;
+
+  top: 20px;
+
+  z-index: 100;
+}
+
+.topbar h2 {
+  font-weight: 700;
+
+  margin-bottom: 5px;
+}
+
+.topbar p {
+  margin: 0;
+
+  color: gray;
+}
+
+/* Gold Button */
+
+.btn-gold {
+  background: var(--gold);
+
+  color: white;
+
+  padding: 12px 25px;
+
+  border: none;
+
+  border-radius: 30px;
+
+  font-weight: 600;
+}
+
+.btn-gold:hover {
+  background: var(--gold-dark);
+
+  color: white;
+}
+
+/* Statistics */
+
+.stats {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 25px;
+
+  margin-bottom: 35px;
+}
+
+.stat-card {
+  background: white;
+
+  border-radius: 18px;
+
+  padding: 25px;
+
+  box-shadow: var(--shadow);
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card h5 {
+  color: gray;
+
+  font-size: 15px;
+
+  margin-bottom: 12px;
+}
+
+.stat-card h2 {
+  font-size: 35px;
+
+  font-weight: 700;
+
+  color: #111827;
+}
+
+.icon {
+  font-size: 45px;
+
+  color: var(--gold);
+}
+
+/* Dynamic Content */
+
+.page-box {
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 25px;
+
+  box-shadow: var(--shadow);
+
+  min-height: 500px;
+}
+
+/* Tables */
+
+.table {
+  margin-bottom: 0;
+}
+
+.table img {
+  width: 75px;
+
+  height: 60px;
+
+  object-fit: cover;
+
+  border-radius: 10px;
+}
+
+.table th {
+  font-weight: 600;
+}
+
+/* Forms */
+
+.form-control,
+.form-select {
+  border-radius: 12px;
+
+  padding: 12px;
+}
+
+/* Modal */
+
+.modal-content {
+  border: none;
+
+  border-radius: 18px;
+}
+
+/* Mobile */
+
+@media (max-width: 991px) {
+  .sidebar {
+    position: fixed;
+
+    left: -280px;
+
+    top: 0;
+
+    width: 260px;
+
+    height: 100vh;
+
+    z-index: 999;
+
+    transition: 0.35s;
+  }
+
+  .sidebar.show {
+    left: 0;
+  }
+
+  .content {
+    margin-left: 0;
+
+    width: 100%;
+  }
+
+  .menu-toggle {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+  }
+
+  .topbar {
+    position: sticky;
+
+    top: 0;
+
+    flex-direction: row;
+
+    justify-content: space-between;
+
+    gap: 15px;
+  }
+}
+
+@media(max-width:768px){
+
+.topbar{
+
+flex-wrap:wrap;
+
+gap:15px;
+
+padding:18px;
+
+}
+
+.topbar>div{
+
+width:100%;
+
+}
+
+#addFoodBtn{
+
+width:100%;
+
+}
+
+}

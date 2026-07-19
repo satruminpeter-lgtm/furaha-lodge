@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Order Summary</title>
+
+    <!-- Bootstrap -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link
+        rel="stylesheet"
+        href="css/cart.css">
+
+</head>
+
+<body>
+
+    <main class="container py-4">
+
+        <!-- Back Button -->
+
+        <div class="back-menu">
+
+            <a href="index1.html">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back To Menu
+
+            </a>
+
+        </div>
+
+        <!-- Card -->
+
+        <div class="order-container">
+
+            <h2 class="page-title">
+
+                Your Order
+
+            </h2>
+
+            <!-- Table Header -->
+
+            <div class="order-header">
+
+                <div>Item</div>
+
+                <div>Price</div>
+
+                <div>Quantity</div>
+
+                <div>Total</div>
+
+                <div></div>
+
+            </div>
+
+            <!-- Dynamic Orders -->
+
+            <div id="orderItems">
+
+                <!-- JS WILL RENDER HERE -->
+
+            </div>
+
+            <!-- Total -->
+
+            <div class="total-section">
+
+                <span>Total Amount</span>
+
+                <span id="grandTotal">
+
+                    TZS 0
+
+                </span>
+
+            </div>
+
+            <!-- =====Customer information -->
+             <div class="customer-section">
+                <h5>Customer Information</h5>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+
+                        <label for="" class="form-label">
+                            Full Name
+                        </label>
+
+                        <input type="text" class="form-control" id="customerName" placeholder="Enter your full name">
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label for="" class="form-label">
+                            Table Number
+                        </label>
+
+                        <select name="" id="tableNumber" class="form-select">
+                            <option value="">Select Table</option>
+
+                            <option value="F1">F1</option>
+                            <option value="F2">F2</option>
+                            <option value="F3">F3</option>
+                            <option value="F4">F4</option>
+                            <option value="VIP-1">VIP-1</option>
+                            <option value="VIP-2">VIP-2</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label for="" class="form-label">
+                            Phone Number
+                        </label>
+
+                        <input type="text" class="form-control" id="customerPhone" placeholder="+255 759 461 213">
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label for="" class="form-label">
+                            Email Address
+                        </label>
+
+                        <input type="email" class="form-control" id="customerEmail"
+                        placeholder="satruminpeter@gmail.com">
+                    </div>
+
+                    <div class="col-12">
+
+                        <label for="" class="form-label">
+                            Special Instructions
+                        </label>
+
+                        <textarea name="" id="customerNote" class="form-control" rows="3"
+                        placeholder="No onions, extra sauce, allergies......."></textarea>
+                    </div>
+                </div>
+             </div>
+
+            <!-- Payment -->
+
+            <div class="payment-section">
+
+                <h5>
+
+                    Payment Method
+
+                </h5>
+
+                <div class="payment-methods">
+
+                    <button
+                        class="payment-btn active"
+                        data-payment="mpesa">
+
+                        M-Pesa
+
+                    </button>
+
+                    <button
+                        class="payment-btn"
+                        data-payment="airtel">
+
+                        Airtel Money
+
+                    </button>
+
+                    <button
+                        class="payment-btn"
+                        data-payment="card">
+
+                        Card Payment
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Place Order -->
+
+            <button
+                class="place-order-btn"
+                id="placeOrderBtn">
+
+                Place Order
+
+            </button>
+
+        </div>
+
+
+    </main>
+
+    <script src="js/cart.js"></script>
+
+</body>
+
+</html>

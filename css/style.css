@@ -1,0 +1,400 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+:root {
+  --primary-color: #0d6efd;
+  --secondary-color: #6c757d;
+  --success-color: #198754;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+  --dark-color: #212529;
+  --light-color: #f8f9fa;
+  --white: #ffffff;
+  --black: #000000;
+
+  --body-bg: #f5f7fa;
+  --text-color: #333333;
+
+  --border-radius: 10px;
+  --box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+  --transition: 0.3s ease;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+/* Navbar */
+.navigation {
+  background-color: hsl(54, 99%, 37%);
+  padding: 10px 20px;
+}
+
+/* Logo */
+.navigation .logo {
+  display: flex;
+  align-items: center;
+}
+
+/* Logo image */
+.logo img {
+  width: 70px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Navigation links */
+.navigation .nav-link {
+  color: #fff;
+  font-weight: 500;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.navigation .nav-link:hover,
+.navigation .nav-link.active {
+  color: #ffc107;
+}
+
+/* Dropdown menu */
+.navigation .dropdown-menu {
+  background-color: #222;
+  border: none;
+}
+
+.navigation .dropdown-item {
+  color: #fff;
+}
+
+.navigation .dropdown-item:hover {
+  background-color: #333;
+  color: #ffc107;
+}
+
+/* Mobile menu */
+.navigation .navbar-collapse {
+  justify-content: flex-end;
+}
+
+/* Toggler button */
+.navigation .navbar-toggler {
+  border: 1px solid #fff;
+}
+
+/* Optional shadow */
+.navigation {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+//+++++++++++++main section
+.main-section{
+    width:100%;
+    padding-top:20px;
+}
+
+.sideNav{
+    min-height:100vh;
+}
+
+.menu-cards{
+    padding:20px;
+}
+
+.main-section .sideNav{
+  background-color: rgba(0, 0, 43, 0.97);
+  margin-right:10px;
+}
+
+
+
+/* ============================== */
+/* ===== Sidebar Container ===== */
+
+.sideNav{
+    background: #1F2937;
+    min-height: 100vh;
+    padding: 30px 15px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+
+    border-right: 1px solid rgba(212,175,55,.3);
+
+    box-shadow:
+        5px 0 25px rgba(0,0,0,.15),
+        inset -1px 0 0 rgba(212,175,55,.15);
+
+    transition: all .4s ease;
+}
+
+/* ===== Navigation List ===== */
+
+.sideNav .navbar-nav{
+    gap: 12px;
+}
+
+/* ===== Navigation Links ===== */
+
+.sideNav .nav-link{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 18px;
+    color: #F9FAFB;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: .3px;
+    transition: all .3s ease;
+}
+
+/* ===== Icons ===== */
+
+.sideNav .nav-link i{
+    font-size: 20px;
+    color: #D4AF37;
+    width: 25px;
+    text-align: center;
+    transition: all .3s ease;
+}
+
+/* ===== Hover Effect ===== */
+
+.sideNav .nav-link:hover{
+    background: #374151;
+    color: #ffffff;
+    transform: translateX(8px);
+    box-shadow:
+        0 0 15px rgba(212,175,55,.15);
+}
+
+/* ===== Active Link ===== */
+
+.sideNav .nav-link.active{
+    background: linear-gradient(
+        135deg,
+        #D4AF37,
+        #B8941F
+    );
+    color: #fff;
+    box-shadow:
+        0 8px 20px rgba(212,175,55,.25);
+}
+
+.sideNav .nav-link.active i{
+    color: white;
+}
+
+/* ===== Mobile ===== */
+
+@media(max-width:991px){
+
+    .sideNav{
+        min-height: auto;
+        border-radius: 20px;
+        margin-bottom: 20px;
+    }
+
+    .sideNav .navbar-nav{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .sideNav .nav-link{
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+}
+
+
+
+/* =================== */
+/* Menu Card */
+.menu-cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:25px;
+}
+
+.menu-cards .card{
+
+    width:31%;
+    border:none;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    background:#fff;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.08);
+
+    transition:.4s ease;
+}
+.menu-cards .card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.15);
+}
+/* images styling */
+.carousel-item img{
+
+    height:260px;
+
+    width:100%;
+
+    object-fit:cover;
+
+    transition:.5s ease;
+}
+/* cards body */
+.card-body{
+
+    padding:20px;
+}
+.card-title{
+
+    font-size:1.3rem;
+
+    font-weight:700;
+
+    color:#2C3E50;
+
+    margin-bottom:12px;
+}
+.card-text{
+
+    color:#6B7280;
+
+    line-height:1.7;
+
+    font-size:.95rem;
+}
+.card-footer{
+
+    background:#fff;
+
+    border-top:1px solid #f0f0f0;
+
+    padding:18px;
+}
+.card-footer span{
+
+    font-size:1.3rem;
+
+    font-weight:700;
+
+    color:#C9A227;
+}
+.card-footer .btn{
+
+    background:#C9A227;
+
+    border:none;
+
+    border-radius:30px;
+
+    padding:10px 25px;
+
+    font-weight:600;
+
+    transition:.3s ease;
+}
+.card-footer .btn:hover{
+
+    background:#a7851c;
+
+    transform:scale(1.05);
+}
+/* =========Responsive===== */
+/* Tablet */
+@media(max-width:992px){
+
+    .menu-cards .card{
+        width:48%;
+    }
+
+}
+/* phone */
+@media(max-width:768px){
+
+    .menu-cards .card{
+        width:100%;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.old{
+  display:none;
+    padding:20px;
+    margin-left:20px;
+}
+.food-breakfast,
+.food-lunch,
+.food-dinner,
+.vegeterian{
+    margin-bottom:50px;
+}
+
+/* Card styling */
+.cards-menu .card{
+    margin-bottom:25px;
+    border:none;
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.cards-menu .card:hover{
+    transform:translateY(-5px);
+}
+
+/* Uniform images */
+.cards-menu .card img{
+    height:250px;
+    object-fit:cover;
+}
+
+/* Uniform card body */
+.cards-menu .card-body{
+    min-height:140px;
+}
+
+
+.swiper{
+    width:100%;
+    padding:20px 0;
+}
+
+.swiper-slide{
+    height:auto;
+}
+
+.swiper-slide .card{
+    height:100%;
+}
+
+.swiper-slide img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
